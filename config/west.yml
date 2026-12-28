@@ -5,18 +5,17 @@ manifest:
     - name: linkedlist
       url-base: https://github.com/LinkedList
   projects:
-    # Fork of ZMK at f9be3ed9 (main as of Nov 2025, Zephyr 3.5) plus a fix that
-    # retries split peripheral discovery after encryption, deferred to the system
-    # work queue (branch fix/split-discovery-retry). ZMK main has since moved to
-    # Zephyr 4.1, which zmk-dongle-screen main does not support yet.
+    # Fork of ZMK main at 603bc3c7 (Dec 2026, Zephyr 4.1) plus a fix that retries
+    # split peripheral discovery after encryption, deferred to the system work
+    # queue (branch fix/split-discovery-retry-main).
     - name: zmk
       remote: linkedlist
-      revision: 40f8ee73aa4f95296b0c2ed59e7d87cdb629a027
+      revision: 13564808a7fd9707c49f7a65c4ce460bf12a0c42
       import: app/west.yml
-    # Fork of janpfischer/zmk-dongle-screen 0.1.2 with the modifier widget fix
-    # (branch fix/mod-status-isr)
+    # Fork of janpfischer/zmk-dongle-screen upgrade-4.1 with the modifier widget
+    # fix (branch fix/mod-status-isr-4.1)
     - name: zmk-dongle-screen
       remote: linkedlist
-      revision: dccbe53f9cb9b0b53386d3e247d4ef648d40c053
+      revision: 154a09bcdba8c04a3baa1a6f109abf98074abeeb
   self:
     path: config

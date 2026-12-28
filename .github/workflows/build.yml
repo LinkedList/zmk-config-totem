@@ -3,4 +3,4 @@ on: [push, pull_request, workflow_dispatch]
 jobs:
   build:
     # Keep in sync with the ZMK base of the fork pinned in config/west.yml
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@f9be3ed9c08b35b1b86df24c0f04913f3b5e50f5
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@603bc3c75759ae59ead26d7e772f91157833a2e8
